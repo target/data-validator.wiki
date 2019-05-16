@@ -1,0 +1,4 @@
+* [Tensorflow Data Validation](https://www.tensorflow.org/tfx/guide/tfdv#tensorflow_data_validation)
+* [Amazon Labs Deequ](https://github.com/awslabs/deequ)
+* [Great Expectations](https://github.com/great-expectations/great_expectations)
+* [Delta Lakes Expectations](https://delta.io/) - Future feature.
