@@ -2,3 +2,4 @@
 * [Amazon Labs Deequ](https://github.com/awslabs/deequ)
 * [Great Expectations](https://github.com/great-expectations/great_expectations)
 * [Delta Lakes Expectations](https://delta.io/) - Future feature.
+* [DBT](https://github.com/fishtown-analytics/dbt) has a feature for [schema-tests](https://docs.getdbt.com/docs/testing#section-schema-tests)
