@@ -6,4 +6,5 @@
 * [DBT](https://github.com/fishtown-analytics/dbt) has a feature for [schema-tests](https://docs.getdbt.com/docs/testing#section-schema-tests)
 
 ## Profiling Projects
-* [Pandas Dataframe Profiling](https://github.com/julioasotodv/spark-df-profiling) [Spark fork](https://github.com/julioasotodv/spark-df-profiling)
+* [Pandas Dataframe Profiling](https://github.com/julioasotodv/spark-df-profiling)
+* Fork of above project that uses Spark,  [spark-df-profileing](https://github.com/julioasotodv/spark-df-profiling)
