@@ -4,6 +4,8 @@
 * [Great Expectations](https://github.com/great-expectations/great_expectations)
 * [Delta Lakes Expectations](https://delta.io/) - Future feature.
 * [DBT](https://github.com/fishtown-analytics/dbt) has a feature for [schema-tests](https://docs.getdbt.com/docs/testing#section-schema-tests)
+* [Collection of R data-cleaning tools](https://github.com/data-cleaning) including [validate](https://cran.r-project.org/web/packages/validate/vignettes/introduction.html). 
+* [Assertive Programming for R Analysis Pipelines](https://www.rdocumentation.org/packages/assertr/versions/2.6)
 
 ## Profiling Projects
 * [Pandas Dataframe Profiling](https://github.com/julioasotodv/spark-df-profiling)
